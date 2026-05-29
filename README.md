@@ -22,10 +22,10 @@ The final selected **Linear Regression** model achieved an outstanding fit on un
 ### 2. Algorithm Comparison (GridSearchCV Results)
 During the model selection phase, three distinct algorithms were thoroughly evaluated based on their cross-validated validation scores:
 
-| Model Algorithm | Best Cross-Validated Score ($R^2$) | Optimal Hyperparameters Found |
-| :--- | :--- | :--- |
-| **Linear Regression** | **0.8480** | `{'fit_intercept': False}` |
-| **Lasso Regression** | **0.7268** | `{'alpha': 2, 'selection': 'random'}` |
-| **Decision Tree Regressor** | **0.7177** | `{'criterion': 'friedman_mse', 'splitter': 'best'}` |
+| Model Algorithm | Best Cross-Validated Score ($R^2$) |
+| :--- | :--- |
+| **Linear Regression** | **0.8480** |
+| **Lasso Regression** | **0.7268** |
+| **Decision Tree Regressor** | **0.7177** |
 
 * **Key Takeaway:** The structural relationships between house prices, square footage, and neighborhood dimensions are highly linear. This is why standard Linear Regression significantly outperformed non-linear algorithms like Decision Trees and regularized models like Lasso on this dataset.

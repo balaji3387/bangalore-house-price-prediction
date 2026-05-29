@@ -29,3 +29,14 @@ During the model selection phase, three distinct algorithms were thoroughly eval
 | **Decision Tree Regressor** | **0.7177** |
 
 * **Key Takeaway:** The structural relationships between house prices, square footage, and neighborhood dimensions are highly linear. This is why standard Linear Regression significantly outperformed non-linear algorithms like Decision Trees and regularized models like Lasso on this dataset.
+
+---
+
+## 💻 How to Run Locally
+
+To spin up this project on your local machine, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/balaji3387/bangalore-house-price-prediction.git](https://github.com/balaji3387/bangalore-house-price-prediction.git)
+   cd bangalore-house-price-prediction
